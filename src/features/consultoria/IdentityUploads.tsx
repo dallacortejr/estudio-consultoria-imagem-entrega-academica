@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useId, useRef, useState } from "react";
 import { ImagePlus, UserRound, X } from "lucide-react";
 
 function SymbolCrop({ src, onApply }: { src: string; onApply: (value: string) => void }) {
@@ -118,6 +118,7 @@ export function IdentityUploads({
 }) {
   const [error, setError] = useState("");
   const pending = useRef(0);
+  const symbolHint = useId();
   return (
     <fieldset className="identity-uploads" disabled={disabled}>
       <legend>
@@ -143,13 +144,8 @@ export function IdentityUploads({
               )}
               {kind === "inner-logo" && value && <img src={value} alt="" />}
             </div>
-            {kind === "inner-logo" && (
-              <small className="identity-placement">
-                Cantos superior direito e inferior esquerdo.
-              </small>
-            )}
+            <span className="identity-upload-title">{label}</span>
             <label className="identity-file-label">
-              {label}
               <span className="identity-file-action" aria-hidden="true">
                 {value ? "Trocar imagem" : "Escolher imagem"}
               </span>
@@ -157,6 +153,7 @@ export function IdentityUploads({
                 type="file"
                 className="identity-file-input"
                 aria-label={label}
+                aria-describedby={kind === "inner-logo" ? symbolHint : undefined}
                 accept="image/png,image/jpeg"
                 onChange={async (e) => {
                   const file = e.target.files?.[0];
@@ -193,12 +190,13 @@ export function IdentityUploads({
                 Remover {kind === "photo" ? "foto" : kind === "logo" ? "logo da capa" : "símbolo"}
               </button>
             )}
-            {kind === "inner-logo" && (
-              <small>Prefira um desenho simples, legível em tamanho pequeno.</small>
-            )}
           </div>
         ))}
       </div>
+      <p className="identity-symbol-hint" id={symbolHint}>
+        Para o símbolo das páginas internas, prefira um desenho simples e legível em tamanho
+        pequeno. Ele aparece nos cantos superior direito e inferior esquerdo.
+      </p>
       {logo && <SymbolCrop src={logo} onApply={onInnerLogo} />}
       <small>PNG ou JPEG · até 3 MB por imagem. Prefira PNG transparente para as logos.</small>
       {error && (
