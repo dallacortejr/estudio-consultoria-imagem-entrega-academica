@@ -164,11 +164,13 @@
   grid-row: span 4;
   grid-template-rows: subgrid;
   align-items: start;
+  justify-items: center;
   min-width: 0;
 }
 .identity-upload-title {
   font-size: 12px;
   font-weight: 600;
+  text-align: center;
 }
 .identity-sheet {
   position: relative;
@@ -480,6 +482,7 @@
 .identity-uploads > .identity-symbol-hint {
   margin: 12px 0 0;
   color: var(--muted);
+  text-align: center;
 }
 
 @media (max-width: 650px) {

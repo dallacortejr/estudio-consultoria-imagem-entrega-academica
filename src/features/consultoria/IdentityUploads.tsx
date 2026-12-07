@@ -1,5 +1,5 @@
 import { useId, useRef, useState } from "react";
-import { ImagePlus, UserRound, X } from "lucide-react";
+import { ImagePlus, Stamp, UserRound, X } from "lucide-react";
 
 function SymbolCrop({ src, onApply }: { src: string; onApply: (value: string) => void }) {
   const image = useRef<HTMLImageElement>(null);
@@ -139,6 +139,8 @@ export function IdentityUploads({
                 <img src={value} alt={"Prévia · " + label} />
               ) : kind === "photo" ? (
                 <UserRound size={28} />
+              ) : kind === "inner-logo" ? (
+                <Stamp size={28} aria-hidden="true" />
               ) : (
                 <ImagePlus size={28} />
               )}
