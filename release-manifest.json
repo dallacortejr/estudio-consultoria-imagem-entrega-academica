@@ -12,7 +12,7 @@
     "pnpm-lock.yaml": "1387a2136618cdc100b8798431087fa5fb9582b0cb18a39f96fe65989ee95820",
     "pnpm-workspace.yaml": "940b38b3964967315e6fb7bc63e60f6d48d739ed0d0ec5333147374ff27c69ed",
     "pytest.ini": "7dc193f0ba72ea91c1f30610d171e872649b5177a6f0da105e34c64bee8db167",
-    "README.md": "a5b109be79a35ff2f549b44d104232030bb42e8c441d34eb593e00ae52b2a7c7",
+    "README.md": "b0a1a83ecbdf43564705d02ac867ce20961d85ac6a744647d3f30d8642ebdab6",
     "requirements-agents-lock.txt": "796c4ccc933dbe8f17cf97c59445df901ad94453ca9590861088471550382c63",
     "requirements-lock.txt": "030f1fb0dafe7e9b438ef52d6be78738bc25f7d2b56e36b3598de92736d14b62",
     "requirements-rag.txt": "72be4521c21acf6a3ff89919b7dce52b411c8ecfb14248737a89333568a47f1e",
@@ -235,7 +235,7 @@
     "editor/src/style.css": "460afc1cceccbd6d3eeb2751b1f5afa0a0147826c138f786860f3d60f68fa712",
     "editor/src/VisualMediaHelp.jsx": "81fd088825e75779030fb1de1d84cb95ee254ee0a22b2148a03e3e6eb57f1172",
     "editor/src/VisualTextGuide.jsx": "565b1acaf9fad8bda57bb898d6fcba38d7192326f41c3d8b72fac87462ca867a",
-    "editor/tests/attendance-ui.test.mjs": "3b667bfb70ecca454a2b0b8a8ccb1bfe1efe9f18ce5b0b9b6ba7ffc162839a0e",
+    "editor/tests/attendance-ui.test.mjs": "e779d23bb3a7541e859ef392c0e601cd0f6d72589bd3f8bd53e89d9532defff9",
     "editor/tests/color-reference.test.mjs": "345be6a1552087e5c4f2fad2e8873aba35e97c70caaadbc85d6ecf9639a6583e",
     "editor/tests/eyebrow-model.test.mjs": "39f2a0c83de3775ca435604c39a9907918254ccdbde4f7cea160942d5c948d06",
     "editor/tests/look-reference.test.mjs": "8877fc7cd40d638d7334e204bd53799031979e47b01a00a4f8f9b6c9a816dd10",
@@ -353,6 +353,9 @@
     "src/features/consultoria/Workspace.tsx": "bb946bd0549d12f2960b4a11850b341a6168f789a826790a3402cad2a791d154",
     ".gitattributes": "2b54b9ce7cf1d909e5db86de2f6b5efebaee369b9bfe1006d24f6fe7b5321e32",
     "src/features/consultoria/work-folder.ts": "b6ce8174d714f2e27bc3b2df264f8d83c55b007e5b7fc3a05e61b1ac37d64638",
-    "src/features/consultoria/WorkFolderField.tsx": "64b9c1d9e66e9b6687c968f5d5b33f6aadbfe3f574c9a8c85d8889e89a2c2af5"
+    "src/features/consultoria/WorkFolderField.tsx": "64b9c1d9e66e9b6687c968f5d5b33f6aadbfe3f574c9a8c85d8889e89a2c2af5",
+    "editor/tests/editor-bundle.mjs": "e622eac60528282236fe633d8c8d925b3e58327b06855cc89fdd492ed27d2b1c",
+    "editor/tests/render.test.mjs": "61a1c35640df5f44801f2c45d48ac239ebb49f7802bca176d75ec4a26efad219",
+    "scripts/migrate-legacy.py": "7fa4508938438561fdf566672ce37820d5bb90a3470c303491a0d30f025a356f"
   }
 }

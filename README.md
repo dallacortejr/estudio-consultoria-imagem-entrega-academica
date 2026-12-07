@@ -46,6 +46,14 @@ No Windows, use Python 3.12 e Node com os gerenciadores indicados. Consulte o [g
 - [Evidências acadêmicas registradas](docs/EVIDENCIAS-ACADEMICAS.md)
 - [Distribuição, PDF de exemplo e hospedagem](docs/DISTRIBUICAO_69.md)
 
+## Testes
+
+Após a instalação do guia, rode `python -m pytest` na raiz. Para incluir os testes de renderização, mantenha `DOSSIE_EDITOR_ROOT` apontando para o editor com Chromium instalado. Na pasta `editor`, execute `npm run build` antes de `npm test`. As suítes usam atendimentos e imagens sintéticos.
+
+## Pasta de trabalho
+
+No cadastro ou em **Meu perfil e assinatura**, a consultora pode autorizar uma pasta em navegador compatível. Novos atendimentos recebem um ZIP restaurável atualizado e o PDF de entrega em arquivo separado. O sistema também mantém o banco da instalação. **Backup e recuperação** fica em **Atendimento** e abre o ZIP como uma cópia para conferência.
+
 ## Limitações
 
 A automação depende dos dados disponíveis e das decisões confirmadas. Sugestões de IA precisam de revisão profissional. O classificador de apoio textual já apresentou falsos apoios em testes. O modo de recuperação e os agentes disponíveis dependem da configuração. As métricas de rodadas anteriores descrevem seus próprios conjuntos e ambientes. A demonstração usa dados fictícios.

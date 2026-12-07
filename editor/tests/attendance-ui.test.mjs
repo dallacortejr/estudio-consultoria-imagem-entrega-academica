@@ -12,8 +12,8 @@ async function open(sid,rows,storage={},account='A',choose=null){
  let data,status=200;const r=rows[sid];
  if(u.pathname==='/auth/me')data={consultant:{id:account,logo:r.profileLogo??null},csrf:'csrf-'+account};
  else if(u.pathname==='/visual-models/options')data=r.options??{models:[{id:'synthetic-model',pages:65,label:'Modelo sintético'}],default_id:'synthetic-model'};
- else if(u.pathname.endsWith('/resources/model-base.json'))data=r.seed;
- else if(u.pathname.endsWith('/resources/layer-manifest.json')){data=r.catalog?structuredClone(r.catalog):JSON.parse(await read('public/layer-manifest.json'));for(const p of data.pages)for(const i of [...p.images,...p.graphics]){i.originalMarkup='';i.layerMarkup='';delete i.thumbnail;}}
+ else if(u.pathname.endsWith('/resources/model-base.json'))data=r.seed??r.project;
+ else if(u.pathname.endsWith('/resources/layer-manifest.json')){data=structuredClone(r.catalog??syntheticCatalog(r.project));for(const p of data.pages)for(const i of [...p.images,...p.graphics]){i.originalMarkup='';i.layerMarkup='';delete i.thumbnail;}}
  else if(/\/resources\/layer-pages\/\d{2}\.json$/.test(u.pathname))data={defs:'',sequence:[{type:'static',markup:'<rect width="1440" height="810" fill="#e7e8eb"/>'},...r.project.pages[Number(u.pathname.match(/(\d{2})\.json$/)[1])-1].layers.map(id=>({type:'image',id}))]};
  else if(u.pathname.endsWith('/visual-project/from-model')){assert.equal(u.searchParams.get('model_id'),r.project.visual_model.id);delete r.uncreated;data=r;status=201;}
  else if(u.pathname.endsWith('/visual-project')&&r.uncreated){data={detail:'not found'};status=404;}
@@ -31,7 +31,36 @@ async function open(sid,rows,storage={},account='A',choose=null){
  await wait(()=>!!button('Salvar no atendimento'));
  return {w,dom,calls,errors,wait,button,select,change,changeAccount:next=>{account=next},key:draftKey(account,sid),snapshot:()=>JSON.parse(w.localStorage.getItem(draftKey(account,sid))),storage:()=>Object.fromEntries(Array.from({length:w.localStorage.length},(_,n)=>{const k=w.localStorage.key(n);return [k,w.localStorage.getItem(k)]}))};
 }
-async function data(){const p=cleanTemplate(JSON.parse(await read('public/layer-example.json')));for(const pg of p.pages)for(const f of pg.fields)f.content={type:'doc',content:[{type:'paragraph'}]};return {id:'P-A',owner:'A',sid:'S-A',revision:1,project:p};}
+function syntheticCatalog(project) {
+ return { layout_version: 1, source: project.source, pages: project.pages.map(page => ({
+  number: page.number, title: page.title, chapter: page.chapter,
+  fieldIds: page.fields.map(field => field.id),
+  images: page.images.map(image => ({ id: image.id, name: image.name })), graphics: [],
+ })) };
+}
+
+async function data() {
+ const fields = ['t001', 't002'].map((suffix, index) => ({
+  id: 'guia-p02-' + suffix, x: 55, y: 30 + index * 45, width: 200, height: 30,
+  fontFamily: 'Montserrat', fontSize: 36, lineHeight: 1.2, align: 'left',
+  color: '#333333', bold: false, italic: false, category: 'personalizado_atendimento',
+  role: 'texto', originalFont: '',
+  content: { type: 'doc', content: [{ type: 'paragraph' }] },
+ }));
+ const image = { id: 'guia-p02-i001', sourceId: 'guia-p02-i001', asset: 'original',
+  name: 'Foto sintética', x: 285, y: 60, width: 100, height: 100, fit: 'contain', zoom: 1,
+  panX: 0, panY: 0, keepRatio: true, order: 0, visible: false, locked: false, rotation: 0, opacity: 1 };
+ const pages = Array.from({ length: 65 }, (_, index) => ({
+  number: index + 1, title: 'Página ' + (index + 1), chapter: 'Teste', locked: index === 0,
+  fields: index === 1 ? fields : [], images: index === 1 ? [image] : [],
+  graphics: [], layers: index === 1 ? [image.id] : [],
+ }));
+ const project = cleanTemplate({ format: 'dossie-text-editor', version: 3, source: 'a'.repeat(64),
+  dimensions: [508, 285.75], pages });
+ const seed = structuredClone(project);
+ project.visual_model = { id: 'synthetic-model', mapping_revision: 8, visual_revision: 18 };
+ return { id: 'P-A', owner: 'A', sid: 'S-A', revision: 1, project, seed };
+}
 
 test('visual guide applies only to a selected empty field and saves a separate revision',async()=>{
  const record=await data(),page=record.project.pages.find(p=>p.number===2);
