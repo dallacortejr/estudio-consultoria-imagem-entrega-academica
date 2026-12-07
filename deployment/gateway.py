@@ -1,6 +1,7 @@
 from contextlib import asynccontextmanager
 from pathlib import Path
 import os
+import re
 import httpx
 from fastapi import FastAPI, Request
 from starlette.responses import JSONResponse, StreamingResponse
@@ -28,6 +29,14 @@ async def demo_scope(request, call_next):
     path = request.url.path
     if path in {'/api/auth/register', '/api/docs', '/api/redoc', '/api/openapi.json'}:
         return JSONResponse({'detail':'Use a conta fornecida para a demonstração.'}, status_code=404)
+    if request.method == 'POST' and re.fullmatch(
+        r'/api/sessions/[^/]+/visual-project/revisions/\d+/(preview|delivery|acceptance|review-pdf)',
+        path,
+    ):
+        return JSONResponse(
+            {'detail': 'Nesta demonstração, abra Ver dossiê de exemplo para consultar o PDF aprovado.'},
+            status_code=409,
+        )
     response = await call_next(request)
     response.headers['X-Robots-Tag'] = 'noindex, nofollow'
     if path.startswith('/api/'):

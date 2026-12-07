@@ -9,4 +9,4 @@ O serviço usa o plano Free, uma URL `onrender.com` e uma cópia isolada do caso
 3. Configure `DEMO_SEED_URL` e `DEMO_SEED_SHA256` no Render. A compilação verifica a soma de verificação e inclui a cópia na imagem privada. Depois que o deploy estiver ativo, a origem temporária pode ser desligada. O serviço restaura o caso a partir da própria imagem. Uma nova compilação sem cache requer uma nova URL para a cópia.
 4. Depois do deploy, confira o status em `/api/health`, o login da Ayana, a ficha de Maria Eduarda, o editor da revisão 106 e **Ver dossiê de exemplo**. Repita a conferência depois de suspender e reiniciar a instância. Mantenha a senha fora do README e da URL.
 
-A aplicação valida o hash do SQLite compactado e do PDF. O editor visual e a leitura do PDF são caminhos separados. O desempenho da geração de um novo PDF no plano gratuito precisa ser medido na instância.
+A aplicação valida o hash do SQLite compactado e do PDF. O editor visual e a leitura do PDF aprovado são caminhos separados. A demonstração gratuita oferece o PDF da revisão 106 e desativa o processamento de novas prévias e PDFs no servidor.

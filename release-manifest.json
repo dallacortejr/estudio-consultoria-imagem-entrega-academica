@@ -327,7 +327,7 @@
     "src/features/consultoria/api.ts": "6322a855b006e68aee7befddcc531708e8f0af2319853cffde2b3af7fa602cc4",
     "src/features/consultoria/CopilotaLauncher.tsx": "59f1de144a2a2469fe4831c3f69bcd0b74c463150f95c1f7cc1f1d63f07a09ed",
     "src/features/consultoria/DemoBilling.tsx": "891fad4f96ac1cf47946e6674ff03143e31775df398809554a705f34db756950",
-    "src/features/consultoria/Dossie.tsx": "a824f8d42b288f715aabbf6a40ccde20054d198b5db37a4ddc0cfe9c007969a6",
+    "src/features/consultoria/Dossie.tsx": "484f9e56da32bb96f8af5bf13ab266ee1bb438ff8baf5de97d5a57c2ce54e9ab",
     "src/features/consultoria/dossier-visual.css": "72332810b5a35929cfd85fd3800631091a5dd82e56e2028385d2090e4b3ab8e9",
     "src/features/consultoria/DossierDelivery.tsx": "774d85914a69ee169fe335a4d262deab431d52ea596124a50e69124307e38a6a",
     "src/features/consultoria/DossierPagePreview.tsx": "7c2e1eaa366230954ea5992556e727aaa85c2ba53f4b74fd620585a40a959de0",
@@ -350,18 +350,18 @@
     "src/features/consultoria/types.ts": "3ea4c2ba8855920489b016fa241214e4f7ec9a2fc112203ccb7ea46dcffc3e0f",
     "src/features/consultoria/useCareHelp.ts": "f0e28c6b4fe4ac40bc655f2438b50dd9c4b560026ebc9d554b7eacc1af7b11f1",
     "src/features/consultoria/useFocusedEmptyField.ts": "cd1248ab8fd3fa3ef4b3f3c09bf7e99d2e59e8b8143ad90931580302c7d62c60",
-    "src/features/consultoria/Workspace.tsx": "bb946bd0549d12f2960b4a11850b341a6168f789a826790a3402cad2a791d154",
+    "src/features/consultoria/Workspace.tsx": "18fd1286e2a3f5c41423df236b91105b95a58f6162faea56f4c6b713aeb9762f",
     ".gitattributes": "2b54b9ce7cf1d909e5db86de2f6b5efebaee369b9bfe1006d24f6fe7b5321e32",
     "src/features/consultoria/work-folder.ts": "b6ce8174d714f2e27bc3b2df264f8d83c55b007e5b7fc3a05e61b1ac37d64638",
     "src/features/consultoria/WorkFolderField.tsx": "64b9c1d9e66e9b6687c968f5d5b33f6aadbfe3f574c9a8c85d8889e89a2c2af5",
     "editor/tests/editor-bundle.mjs": "e622eac60528282236fe633d8c8d925b3e58327b06855cc89fdd492ed27d2b1c",
     "editor/tests/render.test.mjs": "61a1c35640df5f44801f2c45d48ac239ebb49f7802bca176d75ec4a26efad219",
     "scripts/migrate-legacy.py": "7fa4508938438561fdf566672ce37820d5bb90a3470c303491a0d30f025a356f",
-    "Dockerfile": "53774e78799d82c98101c7c0f995777af7da54b9d4eebc2876719dfef044d851",
+    "Dockerfile": "d3ae75d0ad06e9f475bae5c3af5837d03e66096101dafd195532f224292d025d",
     ".dockerignore": "d38f5ca2e8f0670da8e68f46e31abc7d59b37a2c529f580b71d6de8b73dd0481",
     "render.yaml": "fd8c870f02fc81a02f0a5a77de624f819bc5470a5ca2021b55e94fa77381144a",
-    "deployment/gateway.py": "69dc9f4db996f55b986aeea000dfa8b6252e87ab826ee797e4cd0b9b7c605bda",
+    "deployment/gateway.py": "1860cf3c4abeb78df7193906f3259a8888a47153cf06bae1d91d0ce609912b13",
     "deployment/render_demo.py": "c20be462d198369d330c6759996a43c8603bee085450148930063f6a72f52895",
-    "deployment/README.md": "a48b7e62b910903c1680713a4ed465771b8846f343e67cfc71b03e3dadb69682"
+    "deployment/README.md": "c75414457aae48b5ea8a7031c03486678896a3fc5b657d7449b33a1fa15b9953"
   }
 }

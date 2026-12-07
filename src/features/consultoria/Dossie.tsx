@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Check, CheckCheck, Download, RotateCcw, Save } from "lucide-react";
 import type { Package, Session, Source } from "./types";
-import { request } from "./api";
+import { apiUrl, request } from "./api";
 import { DossierDelivery } from "./DossierDelivery";
 import { SourceArchive } from "./SourceArchive";
 import { clientName } from "./format";
@@ -157,13 +157,26 @@ export function Dossie({
         <button disabled={busy || !connected || dirty || hasUnsavedText} onClick={openEditor}>
           Abrir editor visual
         </button>
-        <DossierDelivery
-          key={s.id}
-          sessionId={s.id}
-          disabled={busy || !connected || hasUnsavedText}
-          onOpenEditor={openEditor}
-          onDelivery={onDelivery}
-        />
+        {import.meta.env["VITE_HOSTED_DEMO"] === "true" ? (
+          connected && (
+            <a
+              className="button"
+              href={apiUrl("/visual-models/example/pdf")}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver dossiê de exemplo
+            </a>
+          )
+        ) : (
+          <DossierDelivery
+            key={s.id}
+            sessionId={s.id}
+            disabled={busy || !connected || hasUnsavedText}
+            onOpenEditor={openEditor}
+            onDelivery={onDelivery}
+          />
+        )}
       </div>
       {s.dossie_origem && <SourceArchive key={s.id} session={s} />}
       <aside className="panel page-list">

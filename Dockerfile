@@ -3,7 +3,7 @@ WORKDIR /src/studio
 COPY . .
 RUN npm install --global pnpm@11.25.0 \
     && pnpm install --frozen-lockfile \
-    && NITRO_PRESET=node-server VITE_API_URL=/api VITE_DOSSIE_EDITOR_URL=/editor/ pnpm run build
+    && NITRO_PRESET=node-server VITE_HOSTED_DEMO=true VITE_API_URL=/api VITE_DOSSIE_EDITOR_URL=/editor/ pnpm run build
 WORKDIR /src/studio/editor
 ENV PLAYWRIGHT_BROWSERS_PATH=/opt/playwright
 RUN npm ci --no-audit --no-fund \

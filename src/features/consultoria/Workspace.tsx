@@ -554,16 +554,18 @@ export function Workspace({
               </section>
             </div>
           )}
-          {connected && view === "dossie" && (
-            <a
-              className="example-dossier-link"
-              href={apiUrl("/visual-models/example/pdf")}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <BookOpen size={17} aria-hidden="true" /> Ver dossiê de exemplo
-            </a>
-          )}
+          {connected &&
+            view === "dossie" &&
+            (import.meta.env["VITE_HOSTED_DEMO"] !== "true" || !session) && (
+              <a
+                className="example-dossier-link"
+                href={apiUrl("/visual-models/example/pdf")}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <BookOpen size={17} aria-hidden="true" /> Ver dossiê de exemplo
+              </a>
+            )}
           {session && view === "fichas" && (
             <section
               className="attendance-ficha"
