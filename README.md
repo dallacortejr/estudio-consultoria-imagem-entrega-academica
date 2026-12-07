@@ -11,7 +11,7 @@ O caso demonstrativo reúne **Ayana Valença**, consultora fictícia, e **Maria 
 3. Em **Dossiê**, visualize o trabalho e abra o editor para inspecionar as caixas de texto, fotos e camadas.
 4. Abra **Ver dossiê de exemplo** para conhecer o documento entregue à cliente. Para demonstrar a entrada de novos dados, use outro atendimento fictício.
 
-A [demonstração acadêmica](https://estudio-consultoria-imagem-demo.onrender.com/) está disponível com a conta fictícia informada separadamente. O primeiro acesso após inatividade pode demorar. A instalação local pode ser executada pelas instruções abaixo.
+A [demonstração acadêmica](https://estudio-consultoria-imagem-demo.onrender.com/) usa o mesmo endereço no navegador do computador ou do celular. Entre com o e-mail e a senha da conta fictícia de Ayana Valença, enviados separadamente por canal privado. O primeiro acesso após inatividade pode demorar. A instalação local pode ser executada pelas instruções abaixo.
 
 ## Desafio CBL
 
