@@ -26,4 +26,7 @@ COPY academic /app/academic
 COPY docs /app/docs
 COPY deployment /app/deployment
 COPY --from=frontend /src/studio/.output /app/.output
+ARG DEMO_SEED_URL
+ARG DEMO_SEED_SHA256
+RUN DEMO_SEED_URL="$DEMO_SEED_URL" DEMO_SEED_SHA256="$DEMO_SEED_SHA256" python -m deployment.render_demo --cache-seed
 CMD ["python", "-m", "deployment.render_demo"]

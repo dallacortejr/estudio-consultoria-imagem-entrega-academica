@@ -357,11 +357,11 @@
     "editor/tests/editor-bundle.mjs": "e622eac60528282236fe633d8c8d925b3e58327b06855cc89fdd492ed27d2b1c",
     "editor/tests/render.test.mjs": "61a1c35640df5f44801f2c45d48ac239ebb49f7802bca176d75ec4a26efad219",
     "scripts/migrate-legacy.py": "7fa4508938438561fdf566672ce37820d5bb90a3470c303491a0d30f025a356f",
-    "Dockerfile": "ec70d26d61563b515c58c8c6c5e7c465f65e0a473173c5a9714dddcd482ca877",
+    "Dockerfile": "53774e78799d82c98101c7c0f995777af7da54b9d4eebc2876719dfef044d851",
     ".dockerignore": "d38f5ca2e8f0670da8e68f46e31abc7d59b37a2c529f580b71d6de8b73dd0481",
-    "render.yaml": "8c6a01df3322253e95ad3b5d5b60a72bc55650915678332a8f384592712915c3",
+    "render.yaml": "fd8c870f02fc81a02f0a5a77de624f819bc5470a5ca2021b55e94fa77381144a",
     "deployment/gateway.py": "69dc9f4db996f55b986aeea000dfa8b6252e87ab826ee797e4cd0b9b7c605bda",
-    "deployment/render_demo.py": "0a9823c4842401a315f90317bbec95af9efe5bdd7b03155d5d83417516c76c3b",
-    "deployment/README.md": "f252f541c891e0cd983d1becb989841b24c118e92e98b023875b0a57f1fb86bc"
+    "deployment/render_demo.py": "c20be462d198369d330c6759996a43c8603bee085450148930063f6a72f52895",
+    "deployment/README.md": "a48b7e62b910903c1680713a4ed465771b8846f343e67cfc71b03e3dadb69682"
   }
 }

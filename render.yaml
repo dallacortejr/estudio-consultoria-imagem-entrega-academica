@@ -5,12 +5,9 @@ services:
     plan: free
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/health
+    autoDeployTrigger: "off"
     envVars:
-      - key: DEMO_ASSET_ID
-        sync: false
-      - key: DEMO_ASSET_TOKEN
+      - key: DEMO_SEED_URL
         sync: false
       - key: DEMO_SEED_SHA256
-        sync: false
-      - key: DEMO_AYANA_PASSWORD
         sync: false
