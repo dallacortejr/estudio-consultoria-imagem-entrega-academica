@@ -2,7 +2,7 @@
   "modelo": "shared-layout-069-r106",
   "paginas": 69,
   "sha256": {
-    ".env.example": "ec914fc995e07aaeea0f61c475908cc117be842fe2f8815fac80bb7be44b5ee4",
+    ".env.example": "3ad453a6bc1e1ba66f0b5945508d8e7621d828d7f364412b6d19671c49f62b4d",
     ".gitignore": "8c1be29de5e9f75813a376d833dac0f89ca975080169c8d0bc503c080cc34056",
     ".prettierignore": "52c7c767ff0615eec4eb64cc71265877f7f423eb597d665b5e439f337c661a5a",
     ".prettierrc": "1ed88d3b99eced8dc3b6f58f26645466dd1ceaca6c5a9b818531c941ac28e55b",
@@ -19,7 +19,7 @@
     "requirements-vector.txt": "72e71d8142f1a282ab7ecc29e992559985ac82a7b5720e8106855b11cb15ff84",
     "requirements-vision.txt": "537df20f9bcc66f8b199b4590046ff1dc073c68fbcee107fdf15b2a8996b159f",
     "requirements-voice.txt": "cf034ee8177206076d1b9985904dd29f3f77e20c755198121199581f556c7a3a",
-    "requirements.txt": "c2655389d60ac3cbc1a1c06c8d219c07e1df83ed1977fe06f6db361a211c2c9a",
+    "requirements.txt": "c2da558a88b882e49001a24826d315c1ad2a2de50737324e105e683ec118254e",
     "tsconfig.json": "0ff5b0536ac765fe8beabcfe2202c3069c4cc43136e20e4c2f04c55f6f4ebc84",
     "vite.config.ts": "b803df4f51704ad80c6270f0861368980d9a467a7d73d23d42835416567e4e43",
     "academic/app.py": "2a739bc631543fdbade72ba4088a66969bc983a79db30b08f588baffa46d02d6",
