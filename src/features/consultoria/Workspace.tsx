@@ -26,6 +26,7 @@ import { Copiloto, HistoryPanel, Methodology, Monitor } from "./Panels";
 import { Account, type Consultant } from "./Access";
 import type { Fields, Session, Package } from "./types";
 import { clientName } from "./format";
+import { notifyWorkFolder, useWorkFolder } from "./work-folder";
 
 const normalizeName = (name: string) =>
   name.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("pt-BR");
@@ -45,10 +46,12 @@ export function Workspace({
   consultant,
   onProfile,
   onLogout,
+  storageWarning,
 }: {
   consultant: Consultant;
   onProfile: (c: Consultant) => void;
   onLogout: () => Promise<void>;
+  storageWarning?: string;
 }) {
   const [packages, setPackages] = useState<Package[]>([]);
   const [sessions, setSessions] = useState<Session[]>([]),
@@ -71,6 +74,12 @@ export function Workspace({
   const [showPrevious, setShowPrevious] = useState(false);
   const [resume, setResume] = useState("");
   const [archiveSearch, setArchiveSearch] = useState("");
+  const workFolder = useWorkFolder(consultant.id, connected);
+  function trackFolder(session: Session) {
+    void workFolder
+      .track(session)
+      .catch(() => setNotice("Cópia pendente. Você ainda pode baixar o ZIP pelo dossiê."));
+  }
   const activeSessions = sessions.filter((item) => !item.entrega);
   const archivedSessions = sessions.flatMap((item) =>
     item.entrega && normalizeName(clientName(item)).includes(normalizeName(archiveSearch.trim()))
@@ -143,6 +152,7 @@ export function Workspace({
   }, [unsaved]);
   function replace(s: Session) {
     setSessions((prev) => prev.map((p) => (p.id === s.id ? s : p)));
+    notifyWorkFolder(consultant.id);
   }
   async function run(action: () => Promise<void>) {
     setBusy(true);
@@ -431,6 +441,13 @@ export function Workspace({
                 </div>
               </div>
             )}
+          {(storageWarning || workFolder.pending) && (
+            <p role="status" className="muted small">
+              {workFolder.pending
+                ? "Cópia pendente. Reconecte a pasta no perfil ou baixe o ZIP pelo dossiê."
+                : storageWarning}
+            </p>
+          )}
           {connected && !loading && view === "atendimento" && (
             <div className="attendance-start">
               <section className="panel first-attendance">
@@ -495,6 +512,45 @@ export function Workspace({
                 ) : (
                   <p>Nenhum atendimento em andamento.</p>
                 )}
+              </section>
+              <section className="panel archive-banner">
+                <div>
+                  <span className="eyebrow">BACKUP E RECUPERAÇÃO</span>
+                  <h3>Recupere um atendimento salvo.</h3>
+                  <p>
+                    Selecione o ZIP salvo no seu computador. A restauração abre uma cópia do
+                    atendimento para você revisar.
+                  </p>
+                </div>
+                <label className={`button ${!connected || busy || unsaved ? "disabled" : ""}`}>
+                  <Upload size={16} />
+                  Restaurar backup do dossiê
+                  <input
+                    aria-label="Restaurar backup do dossiê"
+                    type="file"
+                    accept=".zip"
+                    hidden
+                    disabled={!connected || busy || unsaved}
+                    onChange={(e) => {
+                      const file = e.target.files?.[0];
+                      if (unsaved) {
+                        setNotice("Salve as alterações antes de importar um atendimento.");
+                        e.target.value = "";
+                        return;
+                      }
+                      if (file)
+                        void run(async () => {
+                          const s = await importFolder(file, true);
+                          setSessions((prev) => [...prev, s]);
+                          trackFolder(s);
+                          setSid(s.id);
+                          setView("atendimento");
+                          setNotice("Pasta importada. Revise as páginas antes de aprovar.");
+                        });
+                      e.target.value = "";
+                    }}
+                  />
+                </label>
               </section>
             </div>
           )}
@@ -615,47 +671,6 @@ export function Workspace({
                 onDirty={setUnsaved}
               />
               <DemoBilling session={session} disabled={busy || unsaved || !connected} />
-              <section className="panel archive-banner">
-                <div>
-                  <span className="eyebrow">BACKUP E RECUPERAÇÃO</span>
-                  <h3>Recupere um atendimento salvo.</h3>
-                  <p>
-                    Selecione o ZIP salvo no seu computador. A restauração abre uma cópia do
-                    atendimento para você revisar.
-                  </p>
-                </div>
-                <label className={`button ${!connected || busy || unsaved ? "disabled" : ""}`}>
-                  <Upload size={16} />
-                  Restaurar backup do dossiê
-                  <input
-                    aria-label="Restaurar backup do dossiê"
-                    type="file"
-                    accept=".zip"
-                    hidden
-                    disabled={!connected || busy || unsaved}
-                    onChange={(e) => {
-                      const file = e.target.files?.[0];
-                      if (unsaved) {
-                        setNotice("Salve as alterações antes de importar um atendimento.");
-                        e.target.value = "";
-                        return;
-                      }
-                      if (file)
-                        void run(async () => {
-                          const s = await importFolder(file, true);
-                          setSessions((prev) => [...prev, s]);
-                          setSid(s.id);
-                          setView("atendimento");
-                          setNotice("Pasta importada. Revise as páginas antes de aprovar.");
-                        });
-                      e.target.value = "";
-                    }}
-                  />
-                </label>
-              </section>
-              {unsaved && (
-                <p role="status">Salve as alterações do perfil antes de importar um atendimento.</p>
-              )}
             </>
           )}
           {!session &&
@@ -741,6 +756,7 @@ export function Workspace({
           onClose={() => setNewOpen(false)}
           onCreated={(s) => {
             setSessions((prev) => [...prev, s]);
+            trackFolder(s);
             openAttendance(s.id);
             setNewOpen(false);
           }}

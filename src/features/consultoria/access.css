@@ -433,3 +433,70 @@
     flex-shrink: 0;
   }
 }
+
+.account-panel form {
+  max-width: none;
+}
+
+.account-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.work-folder-field {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.work-folder-field p {
+  margin: 5px 0 8px;
+  font-size: 12px;
+}
+
+.identity-upload-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.identity-sheet.logo {
+  width: 92px;
+  height: 90px;
+  aspect-ratio: auto;
+  border-radius: 6px;
+}
+
+.identity-sheet.logo img {
+  position: static;
+  width: 78%;
+  height: 78%;
+}
+
+.identity-sheet.inner-logo img {
+  top: 6%;
+  right: 6%;
+  width: 19%;
+  height: 28%;
+}
+
+.identity-sheet.inner-logo img:last-child {
+  bottom: 7%;
+  left: 6%;
+  width: 25%;
+  height: 35%;
+}
+
+.identity-placement {
+  display: block;
+  margin: 4px 0;
+  color: var(--muted);
+}
+
+@media (max-width: 650px) {
+  .account-fields,
+  .identity-upload-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+}

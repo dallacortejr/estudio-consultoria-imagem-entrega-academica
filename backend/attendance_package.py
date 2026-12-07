@@ -33,6 +33,27 @@ def project_assets(project):
     } | {project.get('resources', {}).get(key) for key in ('cover', 'logo')}
 
 
+@router.get('/work-folder/versions')
+def folder_versions():
+    """Small change feed for the browser that owns the directory permission."""
+    owner = store.owner()
+    with projects.connect() as con:
+        rows = con.execute(
+            """SELECT s.id, json_extract(s.body, '$.revision') AS revision,
+                      json_extract(s.body, '$.entrega') AS delivery,
+                      p.revision AS visual, d.version AS draft
+               FROM sessions s
+               LEFT JOIN visual_projects p ON p.sid=s.id AND p.owner=s.consultant_id
+               LEFT JOIN visual_working_drafts d ON d.project_id=p.id AND d.body IS NOT NULL
+               WHERE s.consultant_id=? ORDER BY s.id""", (owner,)
+        )
+        return {'owner': owner, 'items': [
+            {'id': row['id'], 'version': f"{row['revision']}:{row['visual']}:{row['draft']}",
+             'delivery': json.loads(row['delivery']) if row['delivery'] else None}
+            for row in rows
+        ]}
+
+
 @router.get('/sessions/{sid}/complete-package')
 def export(sid: str, latest_only: bool = False):
     with projects.connect() as con:

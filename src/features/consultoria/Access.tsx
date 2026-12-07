@@ -3,6 +3,8 @@ import { ArrowRight, ShieldCheck, UserRound, LogOut } from "lucide-react";
 import { request, setCsrf } from "./api";
 import { Workspace } from "./Workspace";
 import { IdentityUploads } from "./IdentityUploads";
+import { WorkFolderField } from "./WorkFolderField";
+import { readWorkFolder, saveWorkFolder } from "./work-folder";
 
 const storageNotice =
   "Na instalação local, os dados dos atendimentos ficam no computador que executa o aplicativo. Uma demonstração hospedada usa somente dados fictícios.";
@@ -36,10 +38,13 @@ export function Access() {
     [logo, setLogo] = useState<string | null>(null),
     [innerLogo, setInnerLogo] = useState<string | null>(null),
     [uploading, setUploading] = useState(false);
+  const [folder, setFolder] = useState<Awaited<ReturnType<typeof readWorkFolder>>>();
+  const [folderWarning, setFolderWarning] = useState("");
   function accept(data: AccessResponse) {
     setPhoto(null);
     setLogo(null);
     setInnerLogo(null);
+    setFolder(undefined);
     setCsrf(data.csrf);
     setConsultant(data.consultant);
     setError("");
@@ -60,6 +65,7 @@ export function Access() {
     await request("/auth/logout", "POST");
     setConsultant(null);
     setCsrf("");
+    setFolderWarning("");
     setPhoto(null);
     setLogo(null);
     setInnerLogo(null);
@@ -71,6 +77,7 @@ export function Access() {
         consultant={consultant}
         onProfile={setConsultant}
         onLogout={logout}
+        storageWarning={folderWarning}
       />
     );
   return (
@@ -140,26 +147,35 @@ export function Access() {
                 const fields = new FormData(e.currentTarget);
                 setBusy(true);
                 setError("");
+                setFolderWarning("");
                 try {
-                  accept(
-                    await request<AccessResponse>(
-                      register ? "/auth/register" : "/auth/login",
-                      "POST",
-                      {
-                        ...(register
-                          ? {
-                              name: fields.get("name"),
-                              tagline: fields.get("tagline"),
-                              photo,
-                              logo,
-                              inner_logo: innerLogo,
-                            }
-                          : {}),
-                        email: fields.get("email"),
-                        password: fields.get("password"),
-                      },
-                    ),
+                  const response = await request<AccessResponse>(
+                    register ? "/auth/register" : "/auth/login",
+                    "POST",
+                    {
+                      ...(register
+                        ? {
+                            name: fields.get("name"),
+                            tagline: fields.get("tagline"),
+                            photo,
+                            logo,
+                            inner_logo: innerLogo,
+                          }
+                        : {}),
+                      email: fields.get("email"),
+                      password: fields.get("password"),
+                    },
                   );
+                  if (register && folder) {
+                    try {
+                      await saveWorkFolder(response.consultant.id, folder);
+                    } catch {
+                      setFolderWarning(
+                        "Conta criada. Escolha a pasta de trabalho no perfil para criar as cópias.",
+                      );
+                    }
+                  }
+                  accept(response);
                 } catch (err) {
                   setError(err instanceof Error ? err.message : "Não foi possível acessar.");
                 } finally {
@@ -225,7 +241,12 @@ export function Access() {
                   disabled={busy || uploading}
                 />
               )}
-              {register && <p className="muted small">{storageNotice}</p>}
+              {register && (
+                <>
+                  <p className="muted small">{storageNotice}</p>
+                  <WorkFolderField selection={folder} onSelection={setFolder} />
+                </>
+              )}
               {error && (
                 <p className="message error" role="alert">
                   {error}
@@ -289,6 +310,7 @@ export function Account({
         pertencem à sua conta.
       </p>
       <p className="muted small">{storageNotice}</p>
+      <WorkFolderField owner={consultant.id} />
       <form
         onSubmit={async (e) => {
           e.preventDefault();
@@ -316,21 +338,23 @@ export function Account({
           }
         }}
       >
-        <label>
-          Nome profissional
-          <input
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            minLength={2}
-            maxLength={100}
-            required
-            autoComplete="name"
-          />
-        </label>
-        <label>
-          E-mail de acesso
-          <input value={consultant.email} readOnly />
-        </label>
+        <div className="account-fields">
+          <label>
+            Nome profissional
+            <input
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              minLength={2}
+              maxLength={100}
+              required
+              autoComplete="name"
+            />
+          </label>
+          <label>
+            E-mail de acesso
+            <input value={consultant.email} readOnly />
+          </label>
+        </div>
         <label>
           Frase de apresentação
           <input value={tagline} onChange={(e) => setTagline(e.target.value)} maxLength={120} />

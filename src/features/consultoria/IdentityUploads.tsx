@@ -123,9 +123,7 @@ export function IdentityUploads({
       <legend>
         Sua identidade visual <span>(opcional)</span>
       </legend>
-      <p>
-        Escolha a assinatura completa para a capa e um símbolo compacto para as páginas internas.
-      </p>
+      <p>Use a logo completa na capa e uma versão reduzida como símbolo das páginas internas.</p>
       <div className="identity-upload-grid">
         {(
           [
@@ -145,6 +143,11 @@ export function IdentityUploads({
               )}
               {kind === "inner-logo" && value && <img src={value} alt="" />}
             </div>
+            {kind === "inner-logo" && (
+              <small className="identity-placement">
+                Cantos superior direito e inferior esquerdo.
+              </small>
+            )}
             <label className="identity-file-label">
               {label}
               <span className="identity-file-action" aria-hidden="true">

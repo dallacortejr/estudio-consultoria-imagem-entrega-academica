@@ -3,8 +3,29 @@ import io
 import json
 import zipfile
 
-from backend import visual_render, working_dossier
-from test_approved_visual_model import system
+import pytest
+from fastapi.testclient import TestClient
+
+from backend import store, visual_render, working_dossier
+from backend.app import app
+
+
+@pytest.fixture
+def system(tmp_path, monkeypatch):
+    monkeypatch.setattr(store, 'DB', tmp_path / 'app.sqlite3')
+    monkeypatch.setenv('SAAS_ENFORCE_SUBSCRIPTION', 'false')
+    clients = []
+    for number in range(2):
+        client = TestClient(app)
+        registration = client.post('/auth/register', json={
+            'name': 'Consultora fictícia',
+            'email': f'folder-{number}@example.invalid',
+            'password': 'Teste-pasta-temporaria-2026',
+        })
+        assert registration.status_code == 201, registration.text
+        client.headers['X-CSRF-Token'] = registration.json()['csrf']
+        clients.append(client)
+    return clients
 
 
 def test_single_working_dossier_palette_backup_and_final_delivery(system, monkeypatch):
@@ -19,6 +40,14 @@ def test_single_working_dossier_palette_backup_and_final_delivery(system, monkey
     session = appointment.get('session', appointment)
     path = '/sessions/' + session['id']
     route = path + '/visual-project'
+
+    def folder_version():
+        response = owner.get('/work-folder/versions')
+        assert response.status_code == 200
+        return next(row for row in response.json()['items'] if row['id'] == session['id'])
+
+    initial_version = folder_version()
+    assert all(row['id'] != session['id'] for row in other.get('/work-folder/versions').json()['items'])
 
     record = owner.get(route).json()
     assert record['working']
@@ -37,6 +66,8 @@ def test_single_working_dossier_palette_backup_and_final_delivery(system, monkey
         'revision': session['revision'], 'avaliacao': {'coloracao': palette},
     })
     assert updated.status_code == 200, updated.text
+    ficha_version = folder_version()
+    assert ficha_version['version'] != initial_version['version']
     current = owner.get(route).json()
     assert current['revision'] > record['revision']
     assert panel(current['project']) == base_panel
@@ -52,6 +83,7 @@ def test_single_working_dossier_palette_backup_and_final_delivery(system, monkey
     saved = owner.put(route, json={'expected_revision': revision, 'project': current['project']})
     assert saved.status_code == 200, saved.text
     current = saved.json()
+    assert folder_version()['version'] != ficha_version['version']
     assert owner.get(route + '/revisions').json()['revisions'] == []
 
     switched = owner.put(path + '/ficha', json={
@@ -92,6 +124,7 @@ def test_single_working_dossier_palette_backup_and_final_delivery(system, monkey
     finished = owner.post(delivery)
     assert finished.status_code == 201, finished.text
     assert finished.json()['revision'] == 1
+    assert folder_version()['delivery']['artifact_id'] == finished.json()['id']
     assert owner.post(delivery).json()['id'] == finished.json()['id']
     assert len(owner.get(route + '/revisions').json()['revisions']) == 1
     assert not owner.get(route).json()['working']

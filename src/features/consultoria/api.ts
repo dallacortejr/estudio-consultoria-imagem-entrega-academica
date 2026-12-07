@@ -162,28 +162,30 @@ export async function chat(
   return result;
 }
 
-export async function downloadAttendanceBackup(s: Session) {
-  const path = `/sessions/${encodeURIComponent(s.id)}`;
+export async function attendanceBackup(id: string, signal: AbortSignal | null = null) {
+  const path = `/sessions/${encodeURIComponent(id)}`;
   const complete = await fetch(apiUrl(path + "/complete-package?latest_only=true"), {
     credentials: "include",
+    signal,
   });
-  if (complete.ok) {
-    download(await complete.blob(), `atendimento_${s.id}.zip`);
-    return;
-  }
+  if (complete.ok) return complete.blob();
 
   // O atendimento pode existir antes de ter uma primeira revisão no editor visual.
   if (complete.status === 404) {
-    const basic = await fetch(apiUrl(path + "/export"), { credentials: "include" });
-    if (basic.ok) {
-      download(await basic.blob(), `atendimento_${s.id}.zip`);
-      return;
-    }
+    const basic = await fetch(apiUrl(path + "/export"), {
+      credentials: "include",
+      signal,
+    });
+    if (basic.ok) return basic.blob();
     expired(basic);
   } else {
     expired(complete);
   }
   throw new Error("Não foi possível baixar a cópia do atendimento.");
+}
+
+export async function downloadAttendanceBackup(s: Session) {
+  download(await attendanceBackup(s.id), `atendimento_${s.id}.zip`);
 }
 
 export async function importFolder(file: File, complete = false): Promise<Session> {
