@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "agents/excerpts.py",
+      "sha256": "9594271604e34869c736d90adc60e6b322fd89a44bfdd3488095b7ae114e9267",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/excerpts.py"
+    },
+    {
+      "path": "agents/focus_body.py",
+      "sha256": "a2d74afb6aa249f1813f45011f2458d3c5fd015d4f0cd12ae5e081cc53716928",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/focus_body.py"
+    },
+    {
+      "path": "agents/policy.py",
+      "sha256": "ccc5f376204e3db46cddd2e1bf0cebca4b675627239cf470ac787f3245252526",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/policy.py"
+    },
+    {
+      "path": "agents/prototype.py",
+      "sha256": "86c4d5d08165fbc2f909cedb50dd86d948dab27439ed85f109727168af8aaf11",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/prototype.py"
+    },
+    {
+      "path": "agents/routing.py",
+      "sha256": "b87ae7ef6392ca145bf770d07065682af853ff54e2dd07ba48088ea9b0e6ef94",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/routing.py"
+    },
+    {
+      "path": "agents/search_protocol.py",
+      "sha256": "ac96d0cc3be148a84e8f8c9dffb58078aba45aafd8163905f03810fa8d90bd84",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/search_protocol.py"
+    },
+    {
+      "path": "agents/data/knowledge-manifest.json",
+      "sha256": "c24b2a3576f146490d85ed66a13772338ba0cdb865c88e274dfe29a90eed79d6",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge-manifest.json"
+    },
+    {
+      "path": "agents/data/knowledge/01_coloracao_pessoal.md",
+      "sha256": "1cbf595ea0f622c99c5ea571a7f807d92f75cb09a7521bc92bde663ac755610e",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/01_coloracao_pessoal.md"
+    },
+    {
+      "path": "agents/data/knowledge/02_visagismo.md",
+      "sha256": "4fc046f346309c9f2049d3b53fff45edfb285df96dbc8d8ae69d81f23b421c7f",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/02_visagismo.md"
+    },
+    {
+      "path": "agents/data/knowledge/03_temperamento.md",
+      "sha256": "93ade9773f34aa0d9f0105ac9adc0b68695ad23cb276aae6408e05c6aabee52d",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/03_temperamento.md"
+    },
+    {
+      "path": "agents/data/knowledge/04_tipologia_feminina.md",
+      "sha256": "9f31c6ff3a60a416657452b647a4f70d13a00c9b4111423b8383fa2d13692889",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/04_tipologia_feminina.md"
+    },
+    {
+      "path": "agents/data/knowledge/05_tipologia_masculina.md",
+      "sha256": "661bb59793a975a1b9bfd447b9a6067c31daf0571911ade0d27fb94fe8a8b135",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/05_tipologia_masculina.md"
+    },
+    {
+      "path": "agents/data/knowledge/06_estilos_universais.md",
+      "sha256": "35a3c67a5cd27e68c97ba7b0ff3bb42081187e7b4202d427842397b691e4c4fe",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/06_estilos_universais.md"
+    },
+    {
+      "path": "agents/data/knowledge/07_maquiagem_acessorios.md",
+      "sha256": "afa7ca70449561c346f54b57ff1064b37f45a60994863c0623ada73fe9e30611",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/07_maquiagem_acessorios.md"
+    },
+    {
+      "path": "agents/data/knowledge/08_styling_atendimento.md",
+      "sha256": "45acb3f205347ac77a431e635f0313246c18cc64e610ab769269d3a9f4ee4965",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/engine/data/knowledge/08_styling_atendimento.md"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/protocolo.json",
+      "sha256": "963f640365eb96933edc46fd994b8924b05354d3db4c59c2232322cd1f51019a",
+      "origin": "experiments/03-apoio-hibrido-fp32/protocolo.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/models/manifest.json",
+      "sha256": "fcc6c0af949fae7a2244c6fdf80731f4c5f3d5421a10bbe8c46130ff2c92ad9e",
+      "origin": "experiments/03-apoio-hibrido-fp32/models/manifest.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/data/novos-casos-congelados.json",
+      "sha256": "a407055bf9ca9c508165a77a59c77e85c62488ea66c426cc3a82f222b98058f8",
+      "origin": "experiments/03-apoio-hibrido-fp32/data/novos-casos-congelados.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/data/prepared/train.json",
+      "sha256": "278030d09083d2544cd69e0b0e8627d3dc094f89b2322b34e3e668052f41c094",
+      "origin": "experiments/03-apoio-hibrido-fp32/data/prepared/train.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/data/prepared/val.json",
+      "sha256": "b32509de6c3659f90d847bcc1ad3ebb4a73b2384bf1a51012c1d70d3ec7604a6",
+      "origin": "experiments/03-apoio-hibrido-fp32/data/prepared/val.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/data/prepared/test.json",
+      "sha256": "75c0e26bf8406e93094064642fb1578aa640f06de025da9ab6c611246b0a7ba1",
+      "origin": "experiments/03-apoio-hibrido-fp32/data/prepared/test.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/artifacts/model-v1.joblib",
+      "sha256": "126d1fb753427825f5ff90794fe51d7bf6c12c24a56e998c5037ea85b263cf07",
+      "origin": "experiments/03-apoio-hibrido-fp32/artifacts/model-v1.joblib"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/artifacts/model-v2.joblib",
+      "sha256": "6e96b3ba705c2548a4182f6fea226eb59b24edebf1be6998fe297938a383b133",
+      "origin": "experiments/03-apoio-hibrido-fp32/artifacts/model-v2.joblib"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/baseline_v1.py",
+      "sha256": "5e9d886d809c8958ec461c9d72b9991cb031e69b16e658379230a48121e89452",
+      "origin": "experiments/03-apoio-hibrido-fp32/baseline_v1.py"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/experiment.py",
+      "sha256": "dcc077d34a60dadde7effee050bf99fb6c12e5c26ca1b148dde7205ffc8691f9",
+      "origin": "experiments/03-apoio-hibrido-fp32/experiment.py"
+    },
+    {
+      "path": "ml/02-apoio-semantico/models/semantic/model_quantized.onnx",
+      "sha256": "55614f3c7da74184742eaa0006b978744437aa91de9ba4913db42f94d7844a8f",
+      "origin": "experiments/02-apoio-semantico/models/semantic/model_quantized.onnx"
+    },
+    {
+      "path": "ml/02-apoio-semantico/models/semantic/tokenizer.json",
+      "sha256": "d0091a328b3441d754e481db5a390d7f3b8dabc6016869fd13ba350d23ddc4cd",
+      "origin": "experiments/02-apoio-semantico/models/semantic/tokenizer.json"
+    },
+    {
+      "path": "ml/01-apoio-textual/data/casos-ficticios.json",
+      "sha256": "29205731126bd8597f04935c601d7357e1d290c044278e0797672a9617a4158c",
+      "origin": "experiments/01-apoio-textual/data/casos-ficticios.json"
+    },
+    {
+      "path": "ml/02-apoio-semantico/data/novos-casos-congelados.json",
+      "sha256": "a6a4f263ff5ec9779dae11eacf828f806af7dec7f0f53e56035b0f6bd92dabd6",
+      "origin": "experiments/02-apoio-semantico/data/novos-casos-congelados.json"
+    },
+    {
+      "path": "ml/02-apoio-semantico/results/predictions-validation.json",
+      "sha256": "dc43e926a4c435be790c7212acf9c19d7119c562d8121cf9d9941a25bd8bfc43",
+      "origin": "experiments/02-apoio-semantico/results/predictions-validation.json"
+    },
+    {
+      "path": "ml/02-apoio-semantico/results/predictions-public_retrospective.json",
+      "sha256": "9750b951cd3fb524cc78da9192c09bd3aaec2ad8f2f849aafecb77d6e681cfab",
+      "origin": "experiments/02-apoio-semantico/results/predictions-public_retrospective.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/data/frozen-inputs.json",
+      "sha256": "45fc68a3aed05c66331fc761df07522c447bbdc9b67d777bee3142011fc3285d",
+      "origin": "experiments/03-apoio-hibrido-fp32/data/frozen-inputs.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/artifacts/model-v3.joblib",
+      "sha256": "517ae0050d1cb807848857b85eca144d88d7fb25cd2895a2a1aae3073d912288",
+      "origin": "experiments/03-apoio-hibrido-fp32/artifacts/model-v3.joblib"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/results/metrics.json",
+      "sha256": "82c5f0f34c41c832bc28facfd2922a98bb49ff41e900860fc38de5c313dff89d",
+      "origin": "experiments/03-apoio-hibrido-fp32/results/metrics.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/models/fp32/config.json",
+      "sha256": "3ebbbdf3c3803649b49715fd169207c0f42c4250dfea5dd304b1d8b8f745852a",
+      "origin": "experiments/03-apoio-hibrido-fp32/models/fp32/config.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/models/fp32/model.onnx",
+      "sha256": "95743cad9148e16eac551a13ddccd5cef2bd1e3a56e325451a5e9212fea30cc9",
+      "origin": "experiments/03-apoio-hibrido-fp32/models/fp32/model.onnx"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/models/fp32/README.md",
+      "sha256": "bbf530d28bb3e0f10305414a21fc13c651ec2939582d3e147aed7d8c098e19a5",
+      "origin": "experiments/03-apoio-hibrido-fp32/models/fp32/README.md"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/models/fp32/tokenizer.json",
+      "sha256": "d0091a328b3441d754e481db5a390d7f3b8dabc6016869fd13ba350d23ddc4cd",
+      "origin": "experiments/03-apoio-hibrido-fp32/models/fp32/tokenizer.json"
+    },
+    {
+      "path": "ml/03-apoio-hibrido-fp32/models/fp32/tokenizer_config.json",
+      "sha256": "329b7d21f02c6c6c9d358733b03a34a89cd8e4fe36998869a6ab824b98e9bf9d",
+      "origin": "experiments/03-apoio-hibrido-fp32/models/fp32/tokenizer_config.json"
+    },
+    {
+      "path": "evidence/corrections/02-focused-routing/results/comparison.json",
+      "sha256": "bad8ea49c73a94050e9309180263ba2166360552928029468b066f55e3c4852c",
+      "origin": "delivery/etapa2-20261102/corrections/02-focused-routing/results/comparison.json"
+    },
+    {
+      "path": "evidence/corrections/03-punctual-body/results/punctual.json",
+      "sha256": "94a0d408d4a0cad2b9af64087a17a9ff6c5a42916bbebc242459ddb6430f4107",
+      "origin": "delivery/etapa2-20261102/corrections/03-punctual-body/results/punctual.json"
+    },
+    {
+      "path": "evidence/results/ml-metrics.json",
+      "sha256": "6f133514b504967561ac85b9f1288c6fa7548dc0376f15eb4e1a0b628cf7ef1c",
+      "origin": "delivery/etapa2-20261102/results/ml-metrics.json"
+    }
+  ]
+}

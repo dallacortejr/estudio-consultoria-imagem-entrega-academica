@@ -1,0 +1,12 @@
+/* Official, unmodified font binaries. See public/fonts/manifest.json and licenses. */
+@font-face{font-family:'Montserrat';src:url('/fonts/Montserrat-Variable.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Montserrat';src:url('/fonts/Montserrat-Italic-Variable.ttf') format('truetype');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Tenor Sans';src:url('/fonts/TenorSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Fahkwang';src:url('/fonts/Fahkwang-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Fahkwang';src:url('/fonts/Fahkwang-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Fahkwang';src:url('/fonts/Fahkwang-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Fahkwang';src:url('/fonts/Fahkwang-BoldItalic.ttf') format('truetype');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'Fahkwang Medium';src:url('/fonts/Fahkwang-Medium.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Fahkwang Medium';src:url('/fonts/Fahkwang-MediumItalic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Fahkwang Medium';src:url('/fonts/Fahkwang-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Fahkwang Medium';src:url('/fonts/Fahkwang-BoldItalic.ttf') format('truetype');font-weight:700;font-style:italic;font-display:swap}

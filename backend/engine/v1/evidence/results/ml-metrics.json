@@ -1,0 +1,57 @@
+{
+  "trained_model": "Regressão logística híbrida: TF-IDF e atributos lexicais + probabilidades NLI FP32 congelado",
+  "training": 6672,
+  "validation": 615,
+  "public_test": 1705,
+  "synthetic_test": 120,
+  "threshold": 0.5,
+  "new_training": false,
+  "priority_metric": "Precisão da classe apoio_estimado, para reduzir falsos apoios",
+  "retrospective_public_test": true,
+  "professional_validation": false,
+  "public_retrospective": {
+    "n": 1705,
+    "accuracy": 0.9026392961876832,
+    "precision": 0.8210862619808307,
+    "recall": 0.9049295774647887,
+    "f1": 0.8609715242881072,
+    "macro_f1": 0.8930308884978442,
+    "roc_auc": 0.9493400597074089,
+    "confusion_matrix": [
+      [
+        1025,
+        112
+      ],
+      [
+        54,
+        514
+      ]
+    ],
+    "false_supports": 112
+  },
+  "new_synthetic": {
+    "n": 120,
+    "accuracy": 0.775,
+    "precision": 0.7391304347826086,
+    "recall": 0.85,
+    "f1": 0.7906976744186046,
+    "macro_f1": 0.7737272155876807,
+    "roc_auc": 0.8394444444444444,
+    "confusion_matrix": [
+      [
+        42,
+        18
+      ],
+      [
+        9,
+        51
+      ]
+    ],
+    "false_supports": 18
+  },
+  "sources": [
+    "experiments/03-apoio-hibrido-fp32/results/metrics.json",
+    "experiments/03-apoio-hibrido-fp32/results/predictions-public_retrospective.json",
+    "experiments/03-apoio-hibrido-fp32/results/predictions-new_synthetic.json"
+  ]
+}

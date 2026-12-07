@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "purpose": "Referência interna de faixas de coloração pessoal.",
+  "source": {
+    "document": "Apostila_Coloração_Pessoal2.pdf",
+    "author": "Luciana Ulrich",
+    "year": 2021,
+    "sha256": "5c8f7c3ba444df0971835dc8988e76cbfd19a505178df553d6db87713d4c8e63"
+  },
+  "color_space": "sRGB",
+  "method": "Amostragem de três regiões centrais de cada faixa da ilustração renderizada do PDF.",
+  "color_order": "Da faixa superior à inferior.",
+  "value_status": "Amostras digitais da ilustração, sem códigos oficiais informados no PDF.",
+  "dossier_status": "Pendente de validação e autorização de uso no dossiê.",
+  "palettes": [
+    {
+      "id": "primavera-clara",
+      "name": "Primavera Clara",
+      "page": 25,
+      "colors": [
+        "#F49C81",
+        "#FCE482",
+        "#F57F41",
+        "#EE2437",
+        "#159ED9",
+        "#9BCC5B",
+        "#5CBC67"
+      ]
+    },
+    {
+      "id": "primavera-quente",
+      "name": "Primavera Quente",
+      "page": 24,
+      "colors": [
+        "#E8E74C",
+        "#EED634",
+        "#F15E25",
+        "#EF3A50",
+        "#E11E25",
+        "#6EAD5C",
+        "#41ADC3"
+      ]
+    },
+    {
+      "id": "primavera-brilhante",
+      "name": "Primavera Brilhante",
+      "page": 23,
+      "colors": [
+        "#F6EC3C",
+        "#EE2724",
+        "#F15E26",
+        "#F58C79",
+        "#16AB4C",
+        "#218447",
+        "#209DD3"
+      ]
+    },
+    {
+      "id": "verao-claro",
+      "name": "Verão Claro",
+      "page": 11,
+      "colors": [
+        "#EEE0AB",
+        "#F2AEC8",
+        "#EA8594",
+        "#AD69A1",
+        "#9F8EC4",
+        "#A2C1E2",
+        "#6BC9C9"
+      ]
+    },
+    {
+      "id": "verao-frio",
+      "name": "Verão Frio",
+      "page": 12,
+      "colors": [
+        "#E7E1CD",
+        "#EAB5C9",
+        "#964F6F",
+        "#A4B6CB",
+        "#505696",
+        "#115C66",
+        "#66C6BA"
+      ]
+    },
+    {
+      "id": "verao-suave",
+      "name": "Verão Suave",
+      "page": 13,
+      "colors": [
+        "#DA8CBC",
+        "#F7BBC2",
+        "#693763",
+        "#9E6170",
+        "#E0C1B9",
+        "#7597BB",
+        "#2D9299"
+      ]
+    },
+    {
+      "id": "outono-suave",
+      "name": "Outono Suave",
+      "page": 15,
+      "colors": [
+        "#E6B2A1",
+        "#ED4E68",
+        "#D79BA5",
+        "#FBBB44",
+        "#EE8E50",
+        "#9E9E38",
+        "#70A2B7"
+      ]
+    },
+    {
+      "id": "outono-quente",
+      "name": "Outono Quente",
+      "page": 16,
+      "colors": [
+        "#E41E25",
+        "#ED5F23",
+        "#FBC527",
+        "#B9C83B",
+        "#987E27",
+        "#676833",
+        "#309AA2"
+      ]
+    },
+    {
+      "id": "outono-escuro",
+      "name": "Outono Escuro",
+      "page": 17,
+      "colors": [
+        "#A23322",
+        "#EE6F23",
+        "#F78D23",
+        "#7D4019",
+        "#877E35",
+        "#1C3117",
+        "#0B3137"
+      ]
+    },
+    {
+      "id": "inverno-escuro",
+      "name": "Inverno Escuro",
+      "page": 19,
+      "colors": [
+        "#8B4E6A",
+        "#96225B",
+        "#21736C",
+        "#115895",
+        "#382F84",
+        "#153158",
+        "#0A163A"
+      ]
+    },
+    {
+      "id": "inverno-frio",
+      "name": "Inverno Frio",
+      "page": 20,
+      "colors": [
+        "#C68FC0",
+        "#B44A9B",
+        "#756DB2",
+        "#368C8C",
+        "#613691",
+        "#30347F",
+        "#242B60"
+      ]
+    },
+    {
+      "id": "inverno-brilhante",
+      "name": "Inverno Brilhante",
+      "page": 21,
+      "colors": [
+        "#FFFFFF",
+        "#20B997",
+        "#EE4B96",
+        "#DB1D69",
+        "#603795",
+        "#0E77AD",
+        "#1B449C"
+      ]
+    }
+  ]
+}

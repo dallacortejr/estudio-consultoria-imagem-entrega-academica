@@ -1,0 +1,46 @@
+.haircut-references {
+  padding: 14px 16px;
+  border: 1px solid #c7d2ce;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.haircut-references h2 {
+  font-size: 1rem;
+  margin: 0 0 12px;
+}
+
+.haircut-criteria,
+.haircut-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.haircut-results {
+  margin: 14px 0;
+}
+
+.haircut-results figure {
+  margin: 0;
+  padding: 8px;
+  border: 1px solid #d8dfdc;
+  border-radius: 6px;
+}
+
+.haircut-results img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  background: #f3f2ed;
+}
+
+.haircut-results figcaption {
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.haircut-references .actions {
+  align-items: center;
+}

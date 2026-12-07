@@ -1,0 +1,435 @@
+.access-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.access-story {
+  background: #ebe6dc;
+  padding: 56px clamp(32px, 6vw, 100px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 70px;
+}
+.access-logo {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 23px;
+  letter-spacing: 0.18em;
+}
+.access-logo span {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  margin-top: 3px;
+}
+.access-story h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(52px, 6vw, 84px);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 25px 0;
+}
+.access-story h1 em {
+  color: var(--accent);
+  font-weight: 400;
+}
+.access-story p {
+  max-width: 390px;
+  color: #666055;
+}
+.access-promise {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 12px;
+}
+.access-form-area {
+  padding: 60px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.access-card {
+  width: 100%;
+  max-width: 420px;
+}
+.access-card h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 40px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+.access-card p {
+  color: var(--muted);
+}
+.access-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  margin: 26px 0;
+}
+.access-tabs button {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  padding: 12px;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.access-tabs button.selected {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.access-card form,
+.account-panel form {
+  display: grid;
+  gap: 17px;
+}
+.access-card label,
+.account-panel label {
+  display: grid;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.access-card input,
+.account-panel input {
+  width: 100%;
+  border: 1px solid var(--line);
+  padding: 13px 14px;
+  border-radius: 5px;
+  background: white;
+  color: var(--ink);
+  font-size: 14px;
+}
+.access-card input:focus,
+.account-panel input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.access-card .primary {
+  margin-top: 8px;
+  justify-content: center;
+  padding: 14px;
+}
+.access-card form small,
+.empty-state small {
+  color: var(--muted);
+  font-size: 11px;
+}
+.access-plan {
+  padding: 22px;
+  background: var(--linen);
+  border-radius: 6px;
+  margin: 30px 0;
+}
+.access-plan strong {
+  display: block;
+  margin-top: 7px;
+}
+.access-plan p {
+  font-size: 12px;
+  margin-bottom: 0;
+}
+.account-panel {
+  max-width: 740px;
+}
+.identity-uploads {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  min-width: 0;
+}
+.identity-uploads legend {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0 5px;
+}
+.identity-uploads legend span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.identity-uploads > p {
+  font-size: 12px;
+  margin: 0 0 16px;
+}
+.identity-upload-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.identity-upload {
+  min-width: 0;
+}
+.identity-sheet {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 230px;
+  aspect-ratio: 508 / 285.75;
+  overflow: hidden;
+  background: #e7e8eb;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+.identity-sheet img {
+  position: absolute;
+  object-fit: contain;
+}
+.identity-sheet.logo img {
+  inset: 0 auto auto 0;
+  width: 21.86%;
+  height: 38.69%;
+}
+.identity-sheet.inner-logo {
+  background:
+    linear-gradient(90deg, transparent 5.8%, #bbb18f 5.8%, #bbb18f 6%, transparent 6%),
+    linear-gradient(transparent 6.9%, #bbb18f 6.9%, #bbb18f 7.1%, transparent 7.1%), #e7e8eb;
+}
+.identity-sheet.inner-logo img {
+  top: 0.45%;
+  right: 0.98%;
+  width: 3.94%;
+  height: 7%;
+}
+.identity-sheet.inner-logo img:last-child {
+  top: auto;
+  right: auto;
+  bottom: -1.75%;
+  left: -0.98%;
+  width: 7.87%;
+  height: 14%;
+}
+.identity-crop {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+.identity-crop-frame {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  overflow: hidden;
+  background: #e7e8eb;
+}
+.identity-crop-frame img {
+  display: block;
+  max-width: min(100%, 300px);
+  max-height: 300px;
+}
+.identity-crop-frame span {
+  position: absolute;
+  box-sizing: border-box;
+  border: 2px solid #27645c;
+  box-shadow: 0 0 0 900px #181b1960;
+  pointer-events: none;
+}
+.identity-preview {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--linen);
+  color: var(--muted);
+  border: 1px solid var(--line);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.identity-preview.photo {
+  border-radius: 50%;
+}
+.identity-preview.logo {
+  border-radius: 5px;
+}
+.identity-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.identity-preview.logo img {
+  object-fit: contain;
+  padding: 5px;
+}
+.atelier-app .identity-upload input[type="file"] {
+  font-size: 10px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+}
+.identity-upload input::file-selector-button {
+  background: var(--linen);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  border-radius: 4px;
+  padding: 7px;
+  cursor: pointer;
+}
+.atelier-app .identity-remove {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 0;
+  background: transparent;
+  color: var(--accent);
+  border: 0;
+  font-size: 11px;
+  cursor: pointer;
+}
+.identity-uploads > small {
+  display: block;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 10px;
+}
+.atelier-app .avatar {
+  overflow: hidden;
+}
+.atelier-app .avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.atelier-app .consultant-logo {
+  display: block;
+  max-width: 52px;
+  max-height: 52px;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.atelier-app .brand-symbol {
+  flex-shrink: 0;
+}
+.account-panel form {
+  max-width: 480px;
+  margin: 25px 0;
+}
+.account-panel form button {
+  justify-self: start;
+}
+.atelier-app button.consultant {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.atelier-app .empty-state .button,
+.atelier-app .empty-state .primary {
+  margin: 8px;
+}
+.atelier-app .empty-state small {
+  display: block;
+  margin-top: 12px;
+}
+@media (max-width: 760px) {
+  .access-page {
+    grid-template-columns: 1fr;
+  }
+  .access-story {
+    padding: 32px;
+    gap: 25px;
+  }
+  .access-story h1 {
+    font-size: 48px;
+  }
+  .access-promise {
+    margin: 0;
+  }
+  .access-form-area {
+    padding: 36px 24px;
+  }
+}
+
+.atelier-app button.avatar {
+  padding: 0;
+}
+.workspace-logo {
+  display: none;
+}
+.brand-identity {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.atelier-app .professional-tagline {
+  text-transform: none;
+  letter-spacing: 0.2px;
+  font-size: 10px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.mobile-studio-identity {
+  display: none;
+}
+@media (max-width: 1080px) {
+  .atelier-app .breadcrumb {
+    min-width: 0;
+    flex: 1;
+    padding-right: 12px;
+  }
+  .mobile-studio-identity {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .mobile-studio-identity strong {
+    font-weight: 600;
+  }
+  .mobile-studio-identity .professional-tagline {
+    color: var(--muted);
+  }
+  .desktop-studio-label {
+    display: none;
+  }
+  .atelier-app .topbar {
+    min-height: 58px;
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .topbar-right {
+    flex-shrink: 0;
+  }
+}
+.identity-file-label {
+  position: relative;
+  cursor: pointer;
+}
+.identity-file-action {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 7px 9px;
+  color: var(--accent);
+  background: var(--linen);
+  font-size: 11px;
+  text-align: center;
+}
+.atelier-app .identity-upload .identity-file-input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.identity-file-label:focus-within .identity-file-action {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 760px) {
+  .workspace-logo {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+}

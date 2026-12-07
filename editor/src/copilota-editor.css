@@ -1,0 +1,66 @@
+.visual-text-guide {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #d8c5cd;
+  border-radius: 8px;
+}
+.visual-text-guide:focus-visible { outline: 2px solid #72455a; }
+.visual-guide-message h3 { margin-top: 0; }
+.visual-guide-message p { overflow-wrap: anywhere; }
+.visual-guide-message textarea { box-sizing: border-box; width: 100%; }
+.visual-duda {
+  width: 64px;
+  height: 100px;
+  background: url("/copilota-passos.webp") -384px 0 / 448px 100px no-repeat;
+  animation: visual-duda-walk 840ms linear both;
+}
+.visual-guide-message { animation: visual-guide-open 120ms 840ms both; }
+@keyframes visual-duda-walk {
+  0% { transform: translateX(30px) scaleX(-1); background-position: 0 0; }
+  49% { background-position: 0 0; }
+  50% { background-position: -192px 0; }
+  89% { background-position: -192px 0; transform: translateX(4px) scaleX(-1); }
+  90% { background-position: -384px 0; transform: translateX(3px); }
+  100% { transform: translateX(0); }
+}
+@keyframes visual-guide-open {
+  from { opacity: 0; visibility: hidden; }
+  to { opacity: 1; visibility: visible; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .visual-duda, .visual-guide-message { animation: none; }
+}
+
+.visual-guide-message,
+.visual-media-help {
+  position: relative;
+  padding: 10px 12px;
+  border: 1px solid #d8c5cd;
+  border-radius: 14px;
+  background: #fff8fb;
+  color: #533343;
+}
+.visual-guide-message::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 20px;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  border-bottom: 1px solid #d8c5cd;
+  border-left: 1px solid #d8c5cd;
+  transform: rotate(45deg);
+}
+.visual-media-help {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block: 8px;
+}
+.visual-media-help img { object-fit: contain; }
+.visual-media-help p { margin: 0; overflow-wrap: anywhere; }

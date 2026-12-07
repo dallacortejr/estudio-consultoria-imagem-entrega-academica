@@ -1,0 +1,33 @@
+{
+  "repository": "onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX",
+  "revision": "ca5daf3d11b6c4b3143b1f4602a2edfb64c3ad7e",
+  "variant": "onnx/model.onnx (FP32)",
+  "license_declared": "MIT; cartão do modelo preservado em models/fp32/README.md",
+  "files": {
+    "README.md": {
+      "sha256": "bbf530d28bb3e0f10305414a21fc13c651ec2939582d3e147aed7d8c098e19a5",
+      "bytes": 7420,
+      "url": "https://huggingface.co/onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX/resolve/ca5daf3d11b6c4b3143b1f4602a2edfb64c3ad7e/README.md"
+    },
+    "config.json": {
+      "sha256": "3ebbbdf3c3803649b49715fd169207c0f42c4250dfea5dd304b1d8b8f745852a",
+      "bytes": 989,
+      "url": "https://huggingface.co/onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX/resolve/ca5daf3d11b6c4b3143b1f4602a2edfb64c3ad7e/config.json"
+    },
+    "tokenizer.json": {
+      "sha256": "d0091a328b3441d754e481db5a390d7f3b8dabc6016869fd13ba350d23ddc4cd",
+      "bytes": 17082832,
+      "url": "https://huggingface.co/onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX/resolve/ca5daf3d11b6c4b3143b1f4602a2edfb64c3ad7e/tokenizer.json"
+    },
+    "tokenizer_config.json": {
+      "sha256": "329b7d21f02c6c6c9d358733b03a34a89cd8e4fe36998869a6ab824b98e9bf9d",
+      "bytes": 1286,
+      "url": "https://huggingface.co/onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX/resolve/ca5daf3d11b6c4b3143b1f4602a2edfb64c3ad7e/tokenizer_config.json"
+    },
+    "model.onnx": {
+      "sha256": "95743cad9148e16eac551a13ddccd5cef2bd1e3a56e325451a5e9212fea30cc9",
+      "bytes": 428150190,
+      "url": "https://huggingface.co/onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX/resolve/ca5daf3d11b6c4b3143b1f4602a2edfb64c3ad7e/onnx/model.onnx"
+    }
+  }
+}

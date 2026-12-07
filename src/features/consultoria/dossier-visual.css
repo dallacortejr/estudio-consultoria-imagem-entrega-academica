@@ -1,0 +1,48 @@
+.dossier-visual-editor {
+  grid-column: 1/-1;
+  min-width: 0;
+}
+.dossier-visual-controls {
+  display: grid;
+  gap: 14px;
+  margin-top: 16px;
+}
+.dossier-visual-controls label {
+  display: grid;
+  gap: 8px;
+}
+.dossier-visual-controls select {
+  max-width: 100%;
+  width: 100%;
+}
+.dossier-visual-controls .diagnostic-image img {
+  max-height: 320px;
+  max-width: 100%;
+  object-fit: contain;
+}
+.dossier-visual-controls details {
+  padding: 14px;
+  border: 1px solid #e5ded3;
+  border-radius: 8px;
+}
+.dossier-visual-controls button {
+  width: fit-content;
+}
+
+.live-dossier-preview {
+  border: 1px solid #e5ded3;
+  border-radius: 8px;
+  padding: 16px;
+}
+.live-dossier-preview > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 1064px;
+  aspect-ratio: 532/376;
+  background: #e7e8eb;
+  border: 1px solid #ddd;
+}
+.live-dossier-preview h4 {
+  margin-top: 0;
+}

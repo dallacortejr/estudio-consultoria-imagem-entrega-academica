@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "repository": "https://github.com/google/fonts",
+  "commit": "29b4ec6df2522a8aee279414b78a07910b065874",
+  "families": [
+    "Montserrat",
+    "Tenor Sans",
+    "Fahkwang",
+    "Fahkwang Medium"
+  ],
+  "files": [
+    {
+      "file": "Montserrat-Variable.ttf",
+      "upstream_family": "montserrat",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/montserrat/Montserrat%5Bwght%5D.ttf",
+      "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+      "bytes": 744936
+    },
+    {
+      "file": "Montserrat-Italic-Variable.ttf",
+      "upstream_family": "montserrat",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/montserrat/Montserrat-Italic%5Bwght%5D.ttf",
+      "sha256": "51607f316bc020e59f03cbf51543eecffbea501c0b31d73e5b82927c5cca442c",
+      "bytes": 762376
+    },
+    {
+      "file": "TenorSans-Regular.ttf",
+      "upstream_family": "tenorsans",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/tenorsans/TenorSans-Regular.ttf",
+      "sha256": "350c882fa9f19927ed108371691d393d5dc1c209edde8472cab8aa8013241366",
+      "bytes": 131896
+    },
+    {
+      "file": "Fahkwang-Regular.ttf",
+      "upstream_family": "fahkwang",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/fahkwang/Fahkwang-Regular.ttf",
+      "sha256": "ce596ef9da1e40d894a1f6dbaca54aab3c699763e2715a649a8146e6ef32fb2b",
+      "bytes": 88168
+    },
+    {
+      "file": "Fahkwang-Italic.ttf",
+      "upstream_family": "fahkwang",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/fahkwang/Fahkwang-Italic.ttf",
+      "sha256": "7455131628894aba848b3fe9ba8c2fa99f6cbc41f52391934e630a4aa8860fab",
+      "bytes": 91048
+    },
+    {
+      "file": "Fahkwang-Bold.ttf",
+      "upstream_family": "fahkwang",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/fahkwang/Fahkwang-Bold.ttf",
+      "sha256": "f44512b78dae665290e0bcbc0b5198462694c894d3300019b69a30d87341f042",
+      "bytes": 87808
+    },
+    {
+      "file": "Fahkwang-BoldItalic.ttf",
+      "upstream_family": "fahkwang",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/fahkwang/Fahkwang-BoldItalic.ttf",
+      "sha256": "607383c7dece1337b2bb573a09136223addc8a54d5e0a34dcd146280052c4805",
+      "bytes": 90980
+    },
+    {
+      "file": "Fahkwang-Medium.ttf",
+      "upstream_family": "fahkwang",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/fahkwang/Fahkwang-Medium.ttf",
+      "sha256": "050aba7762b61b85f3392423adbe221b71c854312ccb548709c4bc61e4518741",
+      "bytes": 88000
+    },
+    {
+      "file": "Fahkwang-MediumItalic.ttf",
+      "upstream_family": "fahkwang",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/fahkwang/Fahkwang-MediumItalic.ttf",
+      "sha256": "0404d0e69c5f21f8be5b65fc2c215ee08c7de9ee89473801c17fb1a5e95a5da6",
+      "bytes": 91132
+    },
+    {
+      "file": "licenses/Montserrat-OFL.txt",
+      "upstream_family": "montserrat",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/montserrat/OFL.txt",
+      "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+      "bytes": 4400
+    },
+    {
+      "file": "licenses/TenorSans-OFL.txt",
+      "upstream_family": "tenorsans",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/tenorsans/OFL.txt",
+      "sha256": "7b826efb1b74a50b1c1aef0a1ba4530925b993ceadc3016d1d787c68a61649dd",
+      "bytes": 4413
+    },
+    {
+      "file": "licenses/Fahkwang-OFL.txt",
+      "upstream_family": "fahkwang",
+      "url": "https://raw.githubusercontent.com/google/fonts/29b4ec6df2522a8aee279414b78a07910b065874/ofl/fahkwang/OFL.txt",
+      "sha256": "f2c0dfa02d6f5c444b4babd7bc0b43be77ea85706e8524342516bc41e43c2f01",
+      "bytes": 4390
+    }
+  ],
+  "note": "Fahkwang Medium is an editor CSS alias using the unchanged Medium/MediumItalic files. No font binary is modified. Tenor Sans has only a regular face; bold/italic are browser synthesized."
+}

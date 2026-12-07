@@ -1,0 +1,117 @@
+.photo-intake-entry {
+  margin: 10px 24px;
+}
+
+.photo-intake {
+  width: min(760px, calc(100% - 24px));
+  max-height: 90vh;
+  color: inherit;
+  border: 1px solid #c0cbc7;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.photo-intake::backdrop {
+  background: #18332f80;
+}
+
+.photo-row {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid #d8dfdc;
+  border-radius: 6px;
+}
+
+.photo-row-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.photo-row-title h3 {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.photo-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.photo-comparison figure {
+  margin: 0;
+  text-align: center;
+}
+
+.photo-comparison img {
+  display: block;
+  width: 100%;
+  height: clamp(110px, 25vh, 250px);
+  object-fit: contain;
+  background: conic-gradient(#e1e7e4 25%, white 0 50%, #e1e7e4 0 75%, white 0) 0 0 / 18px 18px;
+  border: 1px solid #d8dfdc;
+}
+
+.photo-comparison figcaption {
+  margin: 6px 0;
+}
+
+.photo-destinations {
+  max-height: 190px;
+  overflow: auto;
+  margin-bottom: 8px;
+}
+
+.photo-destinations label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.4;
+  margin: 0;
+  padding: 6px 2px;
+}
+
+.photo-destinations input {
+  width: auto;
+  margin: 2px 0 0;
+}
+
+.photo-intake-footer {
+  position: sticky;
+  bottom: -20px;
+  margin-top: 16px;
+  padding: 12px 0;
+  justify-content: flex-end;
+  background: white;
+}
+
+.eyebrow-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 10px;
+}
+
+.eyebrow-frame {
+  position: relative;
+  aspect-ratio: 6 / 5;
+}
+
+.eyebrow-comparison .eyebrow-frame img {
+  height: 100%;
+  object-fit: fill;
+  filter: grayscale(1);
+}
+
+.eyebrow-frame svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  fill: #e5a22f40;
+  stroke: #985900;
+  stroke-width: 5px;
+}

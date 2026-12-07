@@ -1,0 +1,117 @@
+{
+  "started_at": "2026-10-26T20:57:04.132906+00:00",
+  "finished": true,
+  "full_suite_rerun": false,
+  "new_training": false,
+  "rows": [
+    {
+      "id": "rag08",
+      "question": "Como analisar proporções na tipologia masculina?",
+      "trace_id": "aa79b0323f0b4171b0ecf1d09cf3c0d0",
+      "execution_status": "completed",
+      "pass": true,
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8,
+        "supported_claims": [
+          "| Tipo | Como é | Apostar | Evitar | |---|---|---|---| | Trapézio | ombros e tórax mais largos que cintura e quadril, proporcional | quase tudo; peças ajustadas sem apertar | roupas muito largas que escondem a forma | | Triângulo invertido | ombros muito largos, cintura estreita | calças com mais estrutura, cores claras embaixo | ombreiras, listras horizontais no peito | | Retangular | ombros, cintura e quadril alinhados | camadas, blazers estruturados, contraste entre partes | peças muito justas e retas | | Triângulo | quadril e cintura mais largos que os ombros | ombros estruturados, detalhes e cores na parte de cima | calças claras e com volume | | Oval | volume concentrado no abdômen | linhas verticais, tecidos com caimento, peças de cima por fora com comprimento certo | peças coladas, cintos marcados, estampas grandes no tronco |"
+        ],
+        "unsupported_claims": [],
+        "missing_or_irrelevant": [],
+        "reason": "Relevância: direct. Cobertura por assunto: ok. Fidelidade medida por correspondência textual dos blocos."
+      },
+      "checks": {
+        "coverage": {
+          "passed": true,
+          "missing": [],
+          "topics": [
+            {
+              "topic": "corpo_masculino",
+              "files": [
+                "05_tipologia_masculina.md"
+              ],
+              "heading": "medicao|tipos fisicos"
+            }
+          ],
+          "kind": "cobertura_por_assunto_e_ancoras_textuais; nao validacao profissional"
+        },
+        "raw_judge_relevancy": 0.8,
+        "answer_ids": [
+          "A1"
+        ]
+      },
+      "kind": "fidelidade_extrativa_e_relevancia_LLM_com_cobertura"
+    },
+    {
+      "id": "control_contrast",
+      "question": "O que é contraste pessoal?",
+      "trace_id": "2eac8633268f4c289b235d7687d3b137",
+      "execution_status": "completed",
+      "pass": true,
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8,
+        "supported_claims": [
+          "1. Contraste — escala de cinza de 0 a 10 (foto em preto e branco). Marca-se a posição da pele e a do cabelo; a distância entre elas é a graduação. - diferença de 1 a 3 = baixo contraste (claro ou escuro) - 4 a 5 = médio - 6 ou mais = alto 2. Profundidade — comparar tecidos claros e escuros. 3. Intensidade — comparar tecidos suaves e intensos. 4. Temperatura — comparar quente e frio; confirmar o subtom. 5. Teste dos vermelhos — vermelho quente, neutro-quente, neutro-frio e frio. Mostra se a temperatura é característica principal ou secundária. 6. Tecidos das 12 estações — testar só as estações compatíveis com as fases anteriores. 7. (Opcional) Tecidos estampados das estações. Boa prática: não antecipar o resultado; se houver dúvida, fotografar com luz natural (com autorização) e revisar. Pele oliva (\"falsa quente\"): tem fundo amarelado, mas harmoniza com cores frias. Pode aparecer no Verão e no Inverno.",
+          "- Temperatura — quanto de pigmento amarelo (quente) ou azul (frio) a cor tem. - Intensidade (saturação) — cor pura e viva = intensa/brilhante; cor com cinza ou marrom = suave/opaca. - Profundidade (valor) — quanto de branco (clara) ou preto (escura) a cor tem. Contraste é diferente de profundidade: mede a diferença de tom entre pele, cabelos e olhos. Pele muito clara com cabelo preto = alto contraste."
+        ],
+        "unsupported_claims": [],
+        "missing_or_irrelevant": [],
+        "reason": "Relevância: direct. Cobertura por assunto: ok. Fidelidade medida por correspondência textual dos blocos."
+      },
+      "checks": {
+        "coverage": {
+          "passed": true,
+          "missing": [],
+          "topics": [
+            {
+              "topic": "coloracao",
+              "files": [
+                "01_coloracao_pessoal.md"
+              ],
+              "heading": "tres dimensoes|roteiro do teste"
+            }
+          ],
+          "kind": "cobertura_por_assunto_e_ancoras_textuais; nao validacao profissional"
+        },
+        "raw_judge_relevancy": 0.8,
+        "answer_ids": [
+          "A1",
+          "A2"
+        ]
+      },
+      "kind": "fidelidade_extrativa_e_relevancia_LLM_com_cobertura"
+    },
+    {
+      "id": "control_face",
+      "question": "O que considerar nos terços do rosto?",
+      "trace_id": "3ec8cb15cf854b4c8015d224cc54dacb",
+      "execution_status": "completed",
+      "pass": true,
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9,
+        "supported_claims": [
+          "- Terços: superior (testa: intelecto), médio (olhos e nariz: emoção), inferior (boca e queixo: ação/instinto). O terço dominante indica qual aspecto aparece primeiro; o menor pode sugerir o aspecto mais contido. - Lado dominante: um lado do rosto costuma ser mais expressivo; orienta a divisão do cabelo e a assimetria de franjas. - Sobrancelhas: moldura do olhar. Início alinhado à asa do nariz, arco próximo ao terço externo da íris e final na diagonal nariz–canto do olho. Sobrancelhas retas passam firmeza; arqueadas, suavidade. - Olhos e boca: distância, tamanho e inclinação orientam maquiagem e óculos."
+        ],
+        "unsupported_claims": [],
+        "missing_or_irrelevant": [],
+        "reason": "Relevância: direct. Cobertura por assunto: ok. Fidelidade medida por correspondência textual dos blocos."
+      },
+      "checks": {
+        "coverage": {
+          "passed": true,
+          "missing": [],
+          "topics": [],
+          "kind": "cobertura_por_assunto_e_ancoras_textuais; nao validacao profissional"
+        },
+        "raw_judge_relevancy": 0.9,
+        "answer_ids": [
+          "A1"
+        ]
+      },
+      "kind": "fidelidade_extrativa_e_relevancia_LLM_com_cobertura"
+    }
+  ],
+  "finished_at": "2026-10-26T20:57:21.696888+00:00"
+}

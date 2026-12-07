@@ -1,0 +1,34 @@
+.glasses-slots, .glasses-sources, .glasses-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(205px, 100%), 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.glasses-slots {
+  grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
+}
+
+.glasses-sources > div {
+  border: 1px solid #d8dfdc;
+  border-radius: 6px;
+  padding: 10px;
+  overflow-wrap: anywhere;
+}
+
+.glasses-comparison fieldset {
+  min-inline-size: 0;
+}
+
+.glasses-comparison img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  background: #edece7;
+}
+
+.glasses-comparison textarea {
+  display: block;
+  width: 100%;
+  min-height: 3.5em;
+}

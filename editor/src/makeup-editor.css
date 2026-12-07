@@ -1,0 +1,35 @@
+.makeup-canvas {
+  position: absolute;
+  z-index: 10;
+  cursor: crosshair;
+}
+.makeup-point, .makeup-point:hover, .makeup-point[aria-pressed=true] {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  touch-action: none;
+  cursor: move;
+}
+.makeup-point[aria-pressed=true], .makeup-point:focus-visible {
+  outline: 2px solid #006b80;
+  outline-offset: 2px;
+}
+.makeup-products {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.makeup-products button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.makeup-products button span {
+  width: 11px;
+  height: 11px;
+  flex: 0 0 11px;
+  border: 1px solid #796f64;
+  border-radius: 50%;
+}
