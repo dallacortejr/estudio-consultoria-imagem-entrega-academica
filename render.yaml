@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: estudio-consultoria-imagem-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: DEMO_ASSET_ID
+        sync: false
+      - key: DEMO_ASSET_TOKEN
+        sync: false
+      - key: DEMO_SEED_SHA256
+        sync: false
+      - key: DEMO_AYANA_PASSWORD
+        sync: false
