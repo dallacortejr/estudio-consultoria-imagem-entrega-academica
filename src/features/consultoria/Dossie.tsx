@@ -196,7 +196,10 @@ export function Dossie({
         </nav>
         <section className="dossier-backup" aria-labelledby="dossier-backup-title">
           <h4 id="dossier-backup-title">Salvar o trabalho no computador</h4>
-          <p>Baixe uma cópia em ZIP do trabalho atual deste atendimento.</p>
+          <p>
+            O ZIP inclui os dados salvos e, quando há um projeto visual, a versão atual do dossiê
+            com seus recursos de edição. Guarde o arquivo no local de sua escolha.
+          </p>
           <button
             type="button"
             disabled={busy || !connected || hasUnsavedText}

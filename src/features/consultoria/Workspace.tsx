@@ -620,8 +620,8 @@ export function Workspace({
                   <span className="eyebrow">BACKUP E RECUPERAÇÃO</span>
                   <h3>Recupere um atendimento salvo.</h3>
                   <p>
-                    Os atendimentos são carregados automaticamente. Use a importação para recuperar
-                    uma pasta ZIP salva; as páginas importadas passam por nova revisão.
+                    Selecione o ZIP salvo no seu computador. A restauração abre uma cópia do
+                    atendimento para você revisar.
                   </p>
                 </div>
                 <label className={`button ${!connected || busy || unsaved ? "disabled" : ""}`}>

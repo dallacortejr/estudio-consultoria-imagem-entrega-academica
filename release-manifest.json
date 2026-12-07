@@ -323,11 +323,11 @@
     "src/components/ui/toggle.tsx": "9ad802007e7559b1f7d9703346d52fe8c7227b7d565dc729b8346d287506a904",
     "src/components/ui/tooltip.tsx": "9682690fc3755d0f4b8684f2d7b1f77945876d41a45b723d0761b26804ad5010",
     "src/features/consultoria/access.css": "57d21d59e8f2b7e3829e66d9a95e16e3fc70c69e51ab173f0e493cba2f362775",
-    "src/features/consultoria/Access.tsx": "bedf23600b7a202917dac3f31a4422316286340bf606350ffac06965ec237d0a",
+    "src/features/consultoria/Access.tsx": "3c6df4150062fa7988fd99f747130d58e06246433e71b9134763812b5637ad4b",
     "src/features/consultoria/api.ts": "8a9b8922aac22763eefa541f0e18a340c582433ecae75275dd25084a6423759f",
     "src/features/consultoria/CopilotaLauncher.tsx": "59f1de144a2a2469fe4831c3f69bcd0b74c463150f95c1f7cc1f1d63f07a09ed",
     "src/features/consultoria/DemoBilling.tsx": "891fad4f96ac1cf47946e6674ff03143e31775df398809554a705f34db756950",
-    "src/features/consultoria/Dossie.tsx": "ec2a9fe1f892cc025f0689d1d89a672f946d7ef973311bb250501bb1e319c719",
+    "src/features/consultoria/Dossie.tsx": "a824f8d42b288f715aabbf6a40ccde20054d198b5db37a4ddc0cfe9c007969a6",
     "src/features/consultoria/dossier-visual.css": "72332810b5a35929cfd85fd3800631091a5dd82e56e2028385d2090e4b3ab8e9",
     "src/features/consultoria/DossierDelivery.tsx": "774d85914a69ee169fe335a4d262deab431d52ea596124a50e69124307e38a6a",
     "src/features/consultoria/DossierPagePreview.tsx": "7c2e1eaa366230954ea5992556e727aaa85c2ba53f4b74fd620585a40a959de0",
@@ -350,7 +350,7 @@
     "src/features/consultoria/types.ts": "3ea4c2ba8855920489b016fa241214e4f7ec9a2fc112203ccb7ea46dcffc3e0f",
     "src/features/consultoria/useCareHelp.ts": "f0e28c6b4fe4ac40bc655f2438b50dd9c4b560026ebc9d554b7eacc1af7b11f1",
     "src/features/consultoria/useFocusedEmptyField.ts": "cd1248ab8fd3fa3ef4b3f3c09bf7e99d2e59e8b8143ad90931580302c7d62c60",
-    "src/features/consultoria/Workspace.tsx": "babf2c2a513278b1bd36bebdebf5deecba1bb025800608173d69139b8c6fc754",
+    "src/features/consultoria/Workspace.tsx": "c7a852623e2619a2f9a8acdfcb302d1e8843f8450e272ed165b59675ae2cc9ef",
     ".gitattributes": "2b54b9ce7cf1d909e5db86de2f6b5efebaee369b9bfe1006d24f6fe7b5321e32"
   }
 }

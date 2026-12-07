@@ -4,6 +4,9 @@ import { request, setCsrf } from "./api";
 import { Workspace } from "./Workspace";
 import { IdentityUploads } from "./IdentityUploads";
 
+const storageNotice =
+  "Na instalação local, os dados dos atendimentos ficam no computador que executa o aplicativo. Uma demonstração hospedada usa somente dados fictícios.";
+
 export type Consultant = {
   id: string;
   name: string;
@@ -222,6 +225,7 @@ export function Access() {
                   disabled={busy || uploading}
                 />
               )}
+              {register && <p className="muted small">{storageNotice}</p>}
               {error && (
                 <p className="message error" role="alert">
                   {error}
@@ -284,6 +288,7 @@ export function Account({
         Seu nome acompanha seu espaço de trabalho. Seus atendimentos e sua biblioteca editorial
         pertencem à sua conta.
       </p>
+      <p className="muted small">{storageNotice}</p>
       <form
         onSubmit={async (e) => {
           e.preventDefault();
